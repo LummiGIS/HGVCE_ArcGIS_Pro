@@ -20,7 +20,7 @@ Original script created By:   Daniel W Baker
               With the assistance of:
                   Eric Carlson
                   Brian Bledsoe
-                  Thomas Flowe
+                  Thomas Flowe.
 Updated for: ArcGIS Pro & Python 3 with the default (locked) ArcGIS Pro 3.6 Python environment by Gerry Gabrisch.
 
 Using modifications of:
