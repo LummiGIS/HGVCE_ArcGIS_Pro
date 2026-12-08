@@ -16,14 +16,20 @@ The following files are required:
         2. The filled-DEM that was the source of the stream delineation
         3. An estimated Manning's roughness value
 
-Updated for: ArcGIS Pro & Python 3 (Pure native file I/O, no CSV library dependency)
+Original script created By:   Daniel W Baker
+              With the assistance of:
+                  Eric Carlson
+                  Brian Bledsoe
+                  Thomas Flowe
+Updated for: ArcGIS Pro & Python 3 with the default (locked) ArcGIS Pro 3.6 Python environment by Gerry Gabrisch.
 
-
-Updated script by Julian Scott written for arcpy 2.7 to Pro 3.6
-
-
-Sometimes at line 856 (or sometimes later in the script) the code will throw an error claiming in cannot delete a raster file.  
+Using modifications of:
+      http://forums.esri.com/Thread.asp?c=93&f=1728&t=191496&g=1 (adapted for shapefile loops)
+      http://arcscripts.esri.com/details.asp?dbid=15756 (adapted for stream extensions to split hillslopes)
+      CreateFeaturesFromTextFile (Python script built into ArcGIS 9.3) from 3/19/2010.
+      
+**Sometimes at line 856 (or sometimes later in the script) the code will throw an error claiming in cannot delete a raster file at line XXX.  
 This is odd because it is trying to save raster files when it returns this error.
 I added a 20 second pause at line 824 and this will (mostly) allow the code to run on a 70 part stream segment portion of the
 test data without returning the error, but not always.  I assume this is just another example of poor quality Esri software since
-the error does not match the code.
+the error does not match the code.**
