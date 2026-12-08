@@ -108,6 +108,10 @@ try:
     glacial_min_elev = 2500  # Lower limit of glacial influence
     
     
+    inShapeFile = r'\\libc.lummi-nsn.net\libcdfs\GISPublic\GerryG\Python3\HGVCE\TestWorkspace\temp\hill_cut_final.shp'
+    out_feature_class =  r'\\libc.lummi-nsn.net\libcdfs\GISPublic\GerryG\Python3\HGVCE\TestWorkspace\temp\hill_cut_final_singlepart.shp'
+        
+    
     
     print(f'  valley_section= {valley_section}')
     print(f'  inDEM = {inDEM}')
@@ -449,11 +453,9 @@ try:
     print('G. Extract individual cutlines from comprehensive cutline shapefile')
     
     
-    #inShapeFile = hill_cut_final
+    inShapeFile = hill_cut_final
     
-    inShapeFile = r'\\libc.lummi-nsn.net\libcdfs\GISPublic\GerryG\Python3\HGVCE\TestWorkspace\temp\hill_cut_final.shp'
-    out_feature_class =  r'\\libc.lummi-nsn.net\libcdfs\GISPublic\GerryG\Python3\HGVCE\TestWorkspace\temp\hill_cut_final_singlepart.shp'
-    
+ 
     arcpy.management.MultipartToSinglepart(inShapeFile, out_feature_class)
     
     
